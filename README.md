@@ -1,4 +1,4 @@
-## Hi there~~
+## 안녕하세요
 프로젝트 리포지터리 주소 입니다. https://github.com/HereHear-OSS/HereHear-OSS
 
 안녕하세요 저는 동아대학교 컴퓨터공학과에 재학중인 2544435 김미리내입니다.
